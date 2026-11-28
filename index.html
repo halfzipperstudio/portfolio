@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Graphic Designer</title>
+  <meta name="description" content="Portfolio of Your Name, graphic designer specialising in branding, editorial and packaging.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">Your Name<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Graphic Designer · Based in Your City</p>
+      <h1>I design brands, books &amp; packaging that people <em>remember</em>.</h1>
+      <a href="#work" class="btn">See selected work ↓</a>
+    </section>
+
+    <section id="work" class="work">
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="branding">Branding</button>
+          <button data-filter="editorial">Editorial</button>
+          <button data-filter="packaging">Packaging</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-category="branding">
+          <div class="thumb" style="--c1:#ff5a36;--c2:#ffb199">Aa</div>
+          <h3>Ember Coffee Co.</h3><p>Branding · 2026</p>
+        </article>
+        <article class="card" data-category="editorial">
+          <div class="thumb" style="--c1:#1d3557;--c2:#a8c5e6">¶</div>
+          <h3>Quiet Rooms Magazine</h3><p>Editorial · 2026</p>
+        </article>
+        <article class="card" data-category="packaging">
+          <div class="thumb" style="--c1:#2a9d8f;--c2:#b8e6dd">◐</div>
+          <h3>Fern Skincare</h3><p>Packaging · 2025</p>
+        </article>
+        <article class="card" data-category="branding">
+          <div class="thumb" style="--c1:#6a4c93;--c2:#d4c1ec">✦</div>
+          <h3>Northstar Studio</h3><p>Branding · 2025</p>
+        </article>
+        <article class="card" data-category="editorial">
+          <div class="thumb" style="--c1:#e9c46a;--c2:#fff1c9">§</div>
+          <h3>Field Notes Annual</h3><p>Editorial · 2024</p>
+        </article>
+        <article class="card" data-category="packaging">
+          <div class="thumb" style="--c1:#264653;--c2:#9fc2cc">▲</div>
+          <h3>Peak Brewing</h3><p>Packaging · 2024</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <div class="about-body">
+        <p class="lead">Hi, I'm Your Name — a graphic designer with 8 years of experience helping small businesses and cultural organisations find their visual voice.</p>
+        <p>I work across identity, print and packaging, with a love for bold typography and considered colour. Previously at Studio Example; now independent.</p>
+        <ul class="skills">
+          <li>Brand identity</li><li>Typography</li><li>Editorial layout</li>
+          <li>Packaging</li><li>Illustration</li><li>Art direction</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let's work together.</h2>
+      <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+      <div class="socials">
+        <a href="#">Behance</a><a href="#">Dribbble</a><a href="#">Instagram</a><a href="#">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Your Name. All rights reserved.</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
